@@ -1,0 +1,39 @@
+---
+version: 2.1.1-mary1
+slug: mary_satellite
+name: Mary Satellite (LVA 2.1.1)
+description: Mary's voice satellite, built on linux-voice-assistant 2.1.1 (has the HA 2026.12 mic fix)
+url: https://github.com/deguyyop/mary-voice-fix
+arch:
+  - aarch64
+  - amd64
+init: true
+audio: true
+host_network: true
+discovery:
+  - esphome
+map:
+  - share:rw
+homeassistant: 2026.3.0
+options:
+  name: ""
+  wake_model: "okay_nabu"
+  wakeup_sound: ""
+  listen_during_wake_sound: true
+  enable_thinking_sound: false
+  continue_conversation_delay: 0.5
+  enable_continue_conversation_sound: false
+  audio_input_device: ""
+  audio_output_device: ""
+  debug_logging: true
+schema:
+  name: str?
+  wake_model: str
+  wakeup_sound: str?
+  listen_during_wake_sound: bool
+  enable_thinking_sound: bool
+  continue_conversation_delay: float
+  enable_continue_conversation_sound: bool
+  audio_input_device: str?
+  audio_output_device: str?
+  debug_logging: bool
