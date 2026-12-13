@@ -1,5 +1,5 @@
 ---
-version: 2.1.1-mary1
+version: 2.1.1-mary2
 slug: mary_satellite
 name: Mary Satellite (LVA 2.1.1)
 description: Mary's voice satellite, built on linux-voice-assistant 2.1.1 (has the HA 2026.12 mic fix)
