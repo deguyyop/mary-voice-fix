@@ -32,3 +32,5 @@ RUN tar -xzf /tmp/lva.tar.gz -C /app --strip-components=1 && rm /tmp/lva.tar.gz 
 
 COPY run.py /run.py
 CMD ["python3", "/run.py"]
+
+COPY wakewords/ /app/wakewords/custom/microwakeword/
